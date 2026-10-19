@@ -1,0 +1,7 @@
+FROM apache/airflow:2.7.1-python3.9
+
+COPY requirements-airflow.txt /tmp/requirements-airflow.txt
+RUN pip install --no-cache-dir -r /tmp/requirements-airflow.txt
+
+ENV PYTHONPATH=/opt/airflow
+ENV NTL_PROJECT_ROOT=/opt/airflow
