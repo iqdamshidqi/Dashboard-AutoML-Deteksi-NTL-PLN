@@ -120,11 +120,11 @@ Untuk eksekusi interaktif yang efisien dan hemat memori, kita mendefinisikan ske
 
     add_code("""# Deteksi path dataset secara otomatis (mendukung eksekusi dari root, subfolder notebooks/, maupun path absolut)
 candidate_paths = [
-    "dataset-automl-final-170525.csv",
-    "../dataset-automl-final-170525.csv",
-    "/Users/iqdamshidqiali/Documents/Tugas Akhir/Project/dataset-automl-final-170525.csv"
+    "data/dataset-automl-final-170525.csv",
+    "../data/dataset-automl-final-170525.csv",
+    "/Users/iqdamshidqiali/Documents/Tugas Akhir/Project/data/dataset-automl-final-170525.csv"
 ]
-DATASET_PATH = next((p for p in candidate_paths if os.path.exists(p)), "dataset-automl-final-170525.csv")
+DATASET_PATH = next((p for p in candidate_paths if os.path.exists(p)), "data/dataset-automl-final-170525.csv")
 print(f"Menggunakan dataset path: {DATASET_PATH}")
 
 

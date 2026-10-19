@@ -66,7 +66,7 @@ def run_pipeline(
 
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(description="Jalankan ETL Data NTL")
-    parser.add_argument("--input", type=str, default="dataset-automl-final-170525.csv", help="Path CSV input mentah")
+    parser.add_argument("--input", type=str, default="data/dataset-automl-final-170525.csv", help="Path CSV input mentah")
     parser.add_argument("--output", type=str, default="data/processed_data.csv", help="Path CSV output hasil transformasi")
     parser.add_argument("--preprocessor", type=str, default="models_registry/preprocessor.pkl", help="Path simpan file preprocessor .pkl")
     parser.add_argument("--sample", type=int, default=None, help="Ukuran sampel baris (opsional)")

@@ -17,7 +17,7 @@ sys.path.insert(0, os.path.abspath(os.path.join(os.path.dirname(__file__), "../.
 
 from src.config import DATA_DIR, PROJECT_ROOT
 
-INPUT_CSV = str(PROJECT_ROOT / "dataset-automl-final-170525.csv")
+INPUT_CSV = str(PROJECT_ROOT / "data/dataset-automl-final-170525.csv")
 OUTPUT_EDA_MD = str(DATA_DIR / "HASIL_EDA.md")
 OUTPUT_ETL_MD = str(DATA_DIR / "HASIL_ETL.md")
 OUTPUT_EDA_JSON = str(DATA_DIR / "eda_summary.json")

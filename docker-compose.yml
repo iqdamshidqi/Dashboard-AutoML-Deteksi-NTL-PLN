@@ -141,7 +141,7 @@ services:
       - ./airflow/dags:/opt/airflow/dags
       - ./src:/opt/airflow/src
       - ./data:/opt/airflow/data
-      - ./dataset-automl-final-170525.csv:/opt/airflow/dataset-automl-final-170525.csv:ro
+      - ./data/dataset-automl-final-170525.csv:/opt/airflow/data/dataset-automl-final-170525.csv:ro
       - ./models_registry:/opt/airflow/models_registry
       - airflow_logs:/opt/airflow/logs
     ports:
@@ -166,7 +166,7 @@ services:
       - ./airflow/dags:/opt/airflow/dags
       - ./src:/opt/airflow/src
       - ./data:/opt/airflow/data
-      - ./dataset-automl-final-170525.csv:/opt/airflow/dataset-automl-final-170525.csv:ro
+      - ./data/dataset-automl-final-170525.csv:/opt/airflow/data/dataset-automl-final-170525.csv:ro
       - ./models_registry:/opt/airflow/models_registry
       - airflow_logs:/opt/airflow/logs
     command: scheduler

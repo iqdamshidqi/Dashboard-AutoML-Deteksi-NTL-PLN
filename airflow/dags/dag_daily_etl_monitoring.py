@@ -45,7 +45,7 @@ def run_daily_etl(**context):
     logging.info("Memulai ekstraksi dan transformasi data harian...")
     cmd = [
         sys.executable, str(PROJECT_ROOT / "src/etl/run_etl.py"),
-        "--input", str(PROJECT_ROOT / "dataset-automl-final-170525.csv"),
+        "--input", str(PROJECT_ROOT / "data/dataset-automl-final-170525.csv"),
         "--output", str(PROJECT_ROOT / "data/daily_processed.csv"),
         "--preprocessor", str(PROJECT_ROOT / "data/daily_preprocessor.pkl"),
         "--sample", "10000"
