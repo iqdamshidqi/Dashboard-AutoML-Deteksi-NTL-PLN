@@ -31,3 +31,34 @@ dashboard/.next/
 **/*skill*
 **/prompts/
 **/*prompt*
+
+# Datasets and generated data
+# Keep documentation in data/ trackable, but ignore the dataset contents.
+data/*
+!data/*.md
+!data/.gitkeep
+dataset/
+datasets/
+**/dataset/
+**/datasets/
+
+# Common dataset and serialized-model formats
+*.csv
+*.tsv
+*.parquet
+*.feather
+*.arff
+*.sav
+*.dta
+*.sas7bdat
+*.xlsx
+*.xls
+*.pkl
+*.pickle
+*.npy
+*.npz
+*.h5
+*.hdf5
+*.db
+*.sqlite
+*.sqlite3
